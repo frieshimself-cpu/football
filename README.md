@@ -50,6 +50,27 @@ Everything lives at the top and bottom of **`data.js`**:
 Cheap to tweak: budget, squad shape, nation cap, deadline and the prize split are all
 constants in `data.js`.
 
+## Deploy on Vercel
+
+The repo is zero-config for Vercel (static site, no build):
+
+1. Go to [vercel.com/new](https://vercel.com/new) and **import this GitHub repo**.
+2. Leave everything as detected — Framework Preset **"Other"**, no build command,
+   output directory empty (root). Click **Deploy**.
+3. Done — you'll get a `*.vercel.app` URL (add a custom domain in the project
+   settings if you have one).
+
+From then on **every push to your production branch redeploys automatically** —
+which is exactly how you publish matchday points: edit `PLAYER_POINTS` /
+`LEADERBOARD` in `data.js`, commit, push, and the site updates in seconds.
+
+CLI alternative: `npx vercel --prod` from the repo root.
+
+`vercel.json` ships with security headers; caching is left on Vercel's defaults so
+every deployment instantly busts the cache. A 1200×630 social card
+(`media/og.png`) is wired up via Open Graph / Twitter meta tags, so the link
+previews nicely when shared on X and Telegram.
+
 ## Local preview
 
 ```bash
