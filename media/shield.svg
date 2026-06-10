@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset="0.35" stop-color="#f5b62e"/>
+      <stop offset="0.7" stop-color="#c47f12"/>
+      <stop offset="1" stop-color="#ffd86b"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2c52"/>
+      <stop offset="0.55" stop-color="#101b38"/>
+      <stop offset="1" stop-color="#0a1228"/>
+    </linearGradient>
+    <radialGradient id="ballShine" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#4a5878"/>
+      <stop offset="0.5" stop-color="#222c44"/>
+      <stop offset="1" stop-color="#0d1426"/>
+    </radialGradient>
+  </defs>
+
+  <!-- shield -->
+  <path d="M100 8 L178 30 L178 122 C178 178 142 212 100 232 C58 212 22 178 22 122 L22 30 Z"
+        fill="url(#gold)"/>
+  <path d="M100 20 L166 39 L166 121 C166 170 135 200 100 218 C65 200 34 170 34 121 L34 39 Z"
+        fill="url(#navy)"/>
+
+  <!-- star -->
+  <path d="M100 38 L106.5 56.5 L126 57 L110.5 68.5 L116 87 L100 76 L84 87 L89.5 68.5 L74 57 L93.5 56.5 Z"
+        fill="url(#gold)"/>
+
+  <!-- ball -->
+  <circle cx="100" cy="142" r="46" fill="url(#ballShine)" stroke="url(#gold)" stroke-width="3"/>
+  <g stroke="#f5b62e" stroke-width="2.2" fill="none" opacity="0.95">
+    <path d="M100 120 L117 132 L111 152 L89 152 L83 132 Z" fill="#f5b62e" fill-opacity="0.85"/>
+    <path d="M100 120 L100 102"/>
+    <path d="M117 132 L134 124"/>
+    <path d="M111 152 L122 169"/>
+    <path d="M89 152 L78 169"/>
+    <path d="M83 132 L66 124"/>
+    <path d="M100 102 C112 102 124 110 134 124"/>
+    <path d="M100 102 C88 102 76 110 66 124"/>
+    <path d="M134 124 C138 138 136 154 122 169"/>
+    <path d="M66 124 C62 138 64 154 78 169"/>
+    <path d="M78 169 C92 178 108 178 122 169"/>
+  </g>
+</svg>

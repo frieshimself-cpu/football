@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fantasy World Cup — pick your 15-man squad for United 2026, score points all tournament, and the top managers split the creator-fee prize pool." />
+  <meta property="og:title" content="Fantasy World Cup 2026" />
+  <meta property="og:description" content="Build your squad. Climb the leaderboard. Top managers win the fee pool." />
+  <title>Fantasy World Cup 2026</title>
+  <link rel="icon" href="media/shield.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+
+  <!-- ambient background -->
+  <div class="bg-fx" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="ring ring-1"></div>
+    <div class="ring ring-2"></div>
+    <div class="ring ring-3"></div>
+    <div class="capsule cap-red"></div>
+    <div class="capsule cap-blue"></div>
+    <div class="capsule cap-pink"></div>
+    <div class="capsule cap-red-2"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home">
+        <img class="brand-shield" src="media/shield.svg" width="52" height="62" alt="" />
+        <span class="brand-word">
+          <span class="brand-fantasy">FANTASY</span>
+          <span class="brand-wc">WORLD CUP <span class="brand-star">★</span></span>
+        </span>
+        <span class="brand-ticker" id="brandTicker">$FWC</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <a href="#home" data-nav="home" class="nav-link is-active">Home</a>
+        <a href="#squad" data-nav="squad" class="nav-link">My Squad</a>
+        <a href="#scoring" data-nav="scoring" class="nav-link">Scoring</a>
+        <a href="#leaderboard" data-nav="leaderboard" class="nav-link">Leaderboard</a>
+        <a href="#prizes" data-nav="prizes" class="nav-link">Prizes</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="ca-box" id="caBox" type="button" title="Copy contract address">
+          <span class="ca-label">CA</span>
+          <span class="ca-text" id="caText">TBA</span>
+          <span class="ca-copy" aria-hidden="true">⧉</span>
+        </button>
+        <div class="social-links" id="socialLinks"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HOME ================= -->
+    <section class="view" id="view-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">United 2026 · USA · Mexico · Canada</p>
+          <h1 class="hero-title">
+            <span class="t-white">FANTASY</span><br />
+            <span class="t-gold">WORLD CUP</span>
+            <span class="t-star">★</span>
+          </h1>
+          <p class="hero-sub">
+            Pick your <strong>15-man squad</strong> from the 48 nations. Score points for every goal,
+            assist and clean sheet all tournament long — and the top managers split the
+            <strong class="t-gold-soft">creator-fee prize pool</strong>.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-gold" href="#squad">⚽ Build your squad</a>
+            <a class="btn btn-ghost" id="buyBtn" href="#prizes" target="_blank" rel="noopener noreferrer">Buy <span id="buyTicker">$FWC</span></a>
+          </div>
+
+          <div class="deadline-box">
+            <p class="deadline-label" id="deadlineLabel">SQUADS LOCK — KICKOFF AT THE AZTECA</p>
+            <div class="countdown" id="countdown">
+              <div class="cd-unit"><span class="cd-num" id="cdDays">–</span><span class="cd-lbl">days</span></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-unit"><span class="cd-num" id="cdHours">––</span><span class="cd-lbl">hrs</span></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-unit"><span class="cd-num" id="cdMins">––</span><span class="cd-lbl">min</span></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-unit"><span class="cd-num" id="cdSecs">––</span><span class="cd-lbl">sec</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-shield" aria-hidden="true">
+          <img src="media/shield.svg" alt="" class="hero-shield-img" />
+          <div class="shield-glow"></div>
+        </div>
+      </div>
+
+      <div class="stat-strip">
+        <div class="stat-card">
+          <p class="stat-num t-gold">48</p>
+          <p class="stat-lbl">Nations</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num t-cyan">104</p>
+          <p class="stat-lbl">Matches</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num t-pink">100M</p>
+          <p class="stat-lbl">Your budget</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num t-gold" id="statPool">100%</p>
+          <p class="stat-lbl">of fees to players</p>
+        </div>
+      </div>
+
+      <div class="how-grid">
+        <article class="how-card">
+          <span class="how-step">01</span>
+          <h3>Build your 15</h3>
+          <p>2 keepers, 5 defenders, 5 midfielders, 3 forwards. 100.0M budget, max 3 players per nation. Name your captain for double points.</p>
+        </article>
+        <article class="how-card">
+          <span class="how-step">02</span>
+          <h3>Score all tournament</h3>
+          <p>From the opener at the Azteca to the Final at MetLife — June 11 to July 19. Goals, assists, clean sheets and Man of the Match all bank points.</p>
+        </article>
+        <article class="how-card">
+          <span class="how-step">03</span>
+          <h3>Top managers get paid</h3>
+          <p>Every trade of the coin feeds the pot. After the Final, the prize pool is airdropped to the wallets of the top 10 managers. No entry fee.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SQUAD BUILDER ================= -->
+    <section class="view" id="view-squad" hidden>
+      <div class="view-head">
+        <h2 class="view-title"><span class="t-white">MY</span> <span class="t-gold">SQUAD</span></h2>
+        <p class="view-sub">Pick 15 · max 3 per nation · captain scores double</p>
+      </div>
+
+      <div class="builder-bar">
+        <div class="bb-item">
+          <span class="bb-lbl">Budget left</span>
+          <span class="bb-val" id="budgetLeft">100.0M</span>
+          <div class="budget-track"><div class="budget-fill" id="budgetFill"></div></div>
+        </div>
+        <div class="bb-item">
+          <span class="bb-lbl">Players</span>
+          <span class="bb-val" id="pickCount">0 / 15</span>
+        </div>
+        <div class="bb-item">
+          <span class="bb-lbl">Squad points</span>
+          <span class="bb-val t-gold" id="squadPoints">—</span>
+        </div>
+        <div class="bb-actions">
+          <button class="btn btn-mini btn-ghost" id="autofillBtn" type="button">⚡ Auto-fill</button>
+          <button class="btn btn-mini btn-ghost" id="clearBtn" type="button">✕ Clear</button>
+        </div>
+      </div>
+
+      <div class="builder-layout">
+        <div class="pitch-wrap">
+          <div class="pitch" id="pitch">
+            <div class="pitch-lines" aria-hidden="true"></div>
+            <div class="pitch-row" data-row="GK"></div>
+            <div class="pitch-row" data-row="DEF"></div>
+            <div class="pitch-row" data-row="MID"></div>
+            <div class="pitch-row" data-row="FWD"></div>
+          </div>
+
+          <form class="save-panel" id="savePanel">
+            <div class="save-fields">
+              <label class="field">
+                <span class="field-lbl">Team name *</span>
+                <input type="text" id="teamName" maxlength="28" placeholder="e.g. Diamond Hands FC" autocomplete="off" />
+              </label>
+              <label class="field">
+                <span class="field-lbl">SOL wallet (for prize payouts)</span>
+                <input type="text" id="walletAddr" maxlength="48" placeholder="Your Solana address" autocomplete="off" spellcheck="false" />
+              </label>
+            </div>
+            <div class="save-actions">
+              <button class="btn btn-gold" id="saveBtn" type="submit">💾 Save squad</button>
+              <button class="btn btn-ghost" id="shareBtn" type="button">⧉ Copy squad</button>
+            </div>
+            <p class="save-status" id="saveStatus"></p>
+          </form>
+        </div>
+
+        <aside class="market" aria-label="Player market">
+          <div class="market-head">
+            <input class="market-search" id="marketSearch" type="search" placeholder="Search player…" autocomplete="off" />
+            <div class="market-filters">
+              <div class="pos-tabs" id="posTabs">
+                <button type="button" class="pos-tab is-active" data-pos="ALL">All</button>
+                <button type="button" class="pos-tab" data-pos="GK">GK</button>
+                <button type="button" class="pos-tab" data-pos="DEF">DEF</button>
+                <button type="button" class="pos-tab" data-pos="MID">MID</button>
+                <button type="button" class="pos-tab" data-pos="FWD">FWD</button>
+              </div>
+              <select id="nationFilter" class="market-select" aria-label="Filter by nation">
+                <option value="ALL">All nations</option>
+              </select>
+              <select id="sortSelect" class="market-select" aria-label="Sort players">
+                <option value="price-desc">Price ↓</option>
+                <option value="price-asc">Price ↑</option>
+                <option value="name">Name A–Z</option>
+                <option value="points">Points ↓</option>
+              </select>
+            </div>
+          </div>
+          <ul class="market-list" id="marketList"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= SCORING ================= -->
+    <section class="view" id="view-scoring" hidden>
+      <div class="view-head">
+        <h2 class="view-title"><span class="t-white">HOW YOU</span> <span class="t-gold">SCORE</span></h2>
+        <p class="view-sub">Your full 15 scores in every match their nation plays</p>
+      </div>
+
+      <div class="scoring-layout">
+        <table class="score-table">
+          <thead><tr><th>Action</th><th>Points</th></tr></thead>
+          <tbody id="scoreRows"></tbody>
+        </table>
+
+        <div class="rules-cards">
+          <article class="rule-card">
+            <h3>🅒 Captain</h3>
+            <p>Your captain scores <strong>double points</strong> for the entire tournament. If he doesn't feature at all, the armband automatically passes to your vice-captain.</p>
+          </article>
+          <article class="rule-card">
+            <h3>🔒 One squad, one ride</h3>
+            <p>Unlimited free changes until the opener at the Azteca on <strong>June 11</strong>. After kickoff, squads are locked for the whole tournament — choose players you trust to go deep.</p>
+          </article>
+          <article class="rule-card">
+            <h3>🛰 Points updates</h3>
+            <p>Scores are updated after every matchday and your squad total recalculates automatically. Standings post straight to the <a href="#leaderboard">leaderboard</a> and our socials.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LEADERBOARD ================= -->
+    <section class="view" id="view-leaderboard" hidden>
+      <div class="view-head">
+        <h2 class="view-title"><span class="t-white">GLOBAL</span> <span class="t-gold">LEADERBOARD</span></h2>
+        <p class="view-sub" id="lbSub">Standings update after every matchday</p>
+      </div>
+
+      <div class="lb-wrap">
+        <table class="lb-table" id="lbTable">
+          <thead>
+            <tr><th class="lb-rank">#</th><th>Team</th><th>Manager</th><th class="lb-pts">Pts</th><th class="lb-prize">Prize</th></tr>
+          </thead>
+          <tbody id="lbRows"></tbody>
+        </table>
+        <div class="lb-empty" id="lbEmpty">
+          <p class="lb-empty-big">🏆</p>
+          <p>The leaderboard goes live after Matchday 1.</p>
+          <p class="lb-empty-sub">Save your squad before the deadline to be on it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRIZES ================= -->
+    <section class="view" id="view-prizes" hidden>
+      <div class="view-head">
+        <h2 class="view-title"><span class="t-white">THE</span> <span class="t-gold">PRIZE POOL</span></h2>
+        <p class="view-sub">No entry fee. The coin funds the pot.</p>
+      </div>
+
+      <div class="prize-layout">
+        <div class="prize-explain">
+          <article class="rule-card">
+            <h3>💰 How the pot fills</h3>
+            <p><strong id="poolNote">100% of creator fees</strong> from every <span class="prize-ticker">$FWC</span> trade flow into the prize pool for the whole tournament. The harder the coin trades, the bigger the pot gets.</p>
+          </article>
+          <article class="rule-card">
+            <h3>🎯 How you win</h3>
+            <p>Finish in the <strong>top 10</strong> of the global leaderboard after the Final on July 19. Add your SOL wallet when you save your squad — that's where your share lands.</p>
+          </article>
+          <article class="rule-card">
+            <h3>🪂 Payouts</h3>
+            <p id="payoutNote"></p>
+          </article>
+        </div>
+
+        <div class="prize-table-wrap">
+          <h3 class="prize-table-title">Pool split — top 10</h3>
+          <table class="prize-table"><tbody id="prizeRows"></tbody></table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fantasy World Cup is a community fantasy game. Not affiliated with FIFA, any federation, club or player. Cryptocurrency involves risk — never invest more than you can afford to lose. Nothing here is financial advice.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="slot-menu" id="slotMenu" hidden></div>
+
+  <script src="data.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
