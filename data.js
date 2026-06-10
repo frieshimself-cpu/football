@@ -11,14 +11,14 @@
 
 const CONFIG = {
   projectName: "FANTASY WORLD CUP",
-  ticker: "$FWC",
+  ticker: "$FANTASY",
 
   // Paste your contract address here. Empty string shows "TBA".
-  contractAddress: "",
+  contractAddress: "77jhB2NKLBjdRoUygvEnw3fTkrgjgoEBe2q8FxVHpump",
 
   // Social / buy links. Empty string hides the button.
-  buyUrl: "",       // e.g. pump.fun link
-  twitterUrl: "",   // e.g. https://x.com/yourproject
+  buyUrl: "https://pump.fun/coin/77jhB2NKLBjdRoUygvEnw3fTkrgjgoEBe2q8FxVHpump",
+  twitterUrl: "https://x.com/wcfantasycoin",
   telegramUrl: "",  // e.g. https://t.me/yourproject
 
   // Squad rules

@@ -1,7 +1,7 @@
 # ⚽ Fantasy World Cup 2026
 
 Fantasy football for the **United 2026** World Cup (June 11 – July 19), built for the
-**$FWC** community. Managers pick a 15-man squad, score points all tournament, and the
+**$FANTASY** community. Managers pick a 15-man squad, score points all tournament, and the
 **top 10 on the leaderboard split the creator-fee prize pool** — paid out manually by the team.
 
 100% static site — no backend, no build step. Host it on GitHub Pages, Netlify, Vercel, anywhere.
@@ -35,7 +35,7 @@ Everything lives at the top and bottom of **`data.js`**:
 1. **Launch day** — fill in `CONFIG`:
    - `contractAddress` — paste the CA (shows "TBA" until you do)
    - `buyUrl`, `twitterUrl`, `telegramUrl` — your links
-   - `ticker` — if it's not `$FWC`
+   - `ticker` — if it's not `$FANTASY`
 2. **Collect entries** — have holders post their squad in your Telegram/X using the
    site's **"Copy squad"** button, plus their wallet. That post (and the saved wallet in
    their browser) is your record of who picked what before the deadline.
